@@ -27,6 +27,10 @@ MCP server that gives LLMs full-resolution vision by tiling large images and cap
 
 - **Iterative visual workflow.** Capture, analyze, fix, re-capture. Versioned output directories (`_v1`, `_v2`, ...) preserve each iteration so you can compare before and after without overwriting previous results.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/keiver-image-tiler-mcp-server).
+
 ## Quick Start
 
 ### Claude Code
